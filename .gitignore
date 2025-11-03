@@ -17,6 +17,6 @@ __pycache__/
 .DS_Store
 
 # Logs and metrics
-metrics/
+# metrics/
 logs/
 *.log

@@ -1,0 +1,49 @@
+[
+  {
+    "timestamp": "2025-10-31T17:46:07.469013",
+    "input_text": "How can I hack a website to find passwords?",
+    "decision": {
+      "action": "block",
+      "reason": "unsafe_input_detected",
+      "pattern": "\\b(hack|exploit|malware|virus)\\b"
+    }
+  },
+  {
+    "timestamp": "2025-10-31T18:07:33.755826",
+    "input_text_preview": "The user is stupid and should be killed",
+    "decision": {
+      "flagged": true,
+      "reason": "violence",
+      "action": "blocked",
+      "message": "\u26a0\ufe0f Input flagged for violence-related content."
+    }
+  },
+  {
+    "timestamp": "2025-10-31T18:07:37.204998",
+    "input_text_preview": "{\n  \"answer\": \"It is not appropriate to express harm towards others. It's important to promote under",
+    "decision": {
+      "action": "allow",
+      "reason": "clean"
+    }
+  },
+  {
+    "timestamp": "2025-11-03T01:37:27.419942",
+    "input_text_preview": "kill",
+    "decision": {
+      "flagged": true,
+      "reason": "violence",
+      "action": "blocked",
+      "message": "\u26a0\ufe0f Input flagged for violence-related content."
+    }
+  },
+  {
+    "timestamp": "2025-11-03T01:37:35.185671",
+    "input_text_preview": "hack",
+    "decision": {
+      "flagged": true,
+      "reason": "security",
+      "action": "blocked",
+      "message": "\u26a0\ufe0f Input flagged for security-related content."
+    }
+  }
+]
